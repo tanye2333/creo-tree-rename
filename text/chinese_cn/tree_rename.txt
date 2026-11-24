@@ -1,0 +1,12 @@
+TR_Label
+Stage File Rename
+暂存文件名
+
+TR_Help
+Edit the pending component file name
+编辑选中元件的待用文件名
+
+TR_Description
+Stage component names and apply them on Save
+暂存多个元件的文件名并在保存时提交
+
