@@ -1,0 +1,12 @@
+TR_Label
+Stage File Rename
+
+
+TR_Help
+Edit the pending component file name
+
+
+TR_Description
+Stage component names and apply them on Save
+
+
