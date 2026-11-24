@@ -1,0 +1,12 @@
+/backups/
+/build/
+/bin/*
+!/bin/TreeFileRename.dll
+/protk.dat
+*.prt
+*.prt.*
+*.asm
+*.asm.*
+*.drw
+*.drw.*
+trail.txt*
